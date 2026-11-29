@@ -65,7 +65,7 @@ H2 database; the schema is created and seeded by Liquibase migrations in
 
 ## Testing
 
-> **Note:** Due to lack of time, I asked an AI assistant to create the unit tests for me.
+> **Note:** The unit tests were created by Claude.
 
 ```bash
 ./gradlew test
@@ -122,5 +122,7 @@ The following requirements of the task are not implemented yet:
 
 Other improvements:
 
-- **Writing the unit tests myself:** the current tests were created with an AI assistant due to
-  lack of time.
+- **Writing the unit tests myself:** the current tests were created by Claude.
+- **Clearer separation of concerns:** the application structure should separate different
+  functionalities more clearly, and suitable design patterns should be considered, so that the
+  solution is better structured and easier to develop further.
